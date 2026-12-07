@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Product from "./Products/product";
+import Product from "../../models/product";
 
 const allProductsData = [
   {

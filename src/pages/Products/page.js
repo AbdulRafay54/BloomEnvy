@@ -3,7 +3,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import Product from "./product.js";
+import Product from "../../../models/product.js";
 
 const products = [
   new Product(
