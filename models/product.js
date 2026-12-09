@@ -24,7 +24,7 @@ class Product {
     this.reviews = reviews;
   }
 
-  // Product description ke pehle 15 words return karega
+ 
   getShortDescription() {
     return this.description.split(" ").slice(0, 15).join(" ");
   }
